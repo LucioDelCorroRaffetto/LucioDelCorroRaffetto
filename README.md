@@ -5,10 +5,10 @@
 <h2 align="left">Sobre mí</h2>
 
 <p align="left">🧰 Full Stack Dev: de React al backend sin escalas  <br>
-🐍 Python lover | SQL cruncher | Node wrangler  <br>
+🟦 TypeScript lover | SQL cruncher | Node wrangler  <br>
 🕹️ Haciendo deploys con más fe que pruebas  <br>
 🤖 Hablo JSON más fluido que inglés  <br>
-<br>📬 Contacto: delcorroraffetto@gmail.com<br>🔗 <a href="https://www.linkedin.com/in/luciodelcorroraffetto">LinkedIn</a></p>
+<br>📬 Contacto: delcorroraffetto@gmail.com<br>🔗 <a href="https://www.linkedin.com/in/luciodelcorroraffetto">LinkedIn</a><br>🌐 <a href="https://lucio-dev.vercel.app">Portafolio</a></p>
 
 <h2 align="left">Tecnologías que uso</h2>
 
